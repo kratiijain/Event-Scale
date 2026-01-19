@@ -1,0 +1,7 @@
+{
+  "name": "EventScale SaaS",
+  "description": "A high-performance, cloud-based event registration platform with a credit-based billing system for organisers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
